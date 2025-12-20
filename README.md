@@ -1,5 +1,12 @@
 Build a Page of Playing Cards
 
+
+
+https://github.com/user-attachments/assets/3d5d297e-8290-4ee9-a853-3e5aac5c7415
+
+
+
+
 This course teaches the fundamentals of HTML and CSS, including modern layout, design, accessibility, and responsive web development. You'll build practical projects and gain the skills to create professional, user-friendly webpages.
 
 To qualify for the exam, you must complete the following projects:
